@@ -1,8 +1,11 @@
 """FastAPI application entry point for ResumeMatch AI."""
 
+from dotenv import load_dotenv
 from fastapi import FastAPI
 
 from .api import router
+
+load_dotenv()
 
 app = FastAPI(
     title="ResumeMatch AI",
